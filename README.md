@@ -1,4 +1,5 @@
 <div align="center">
-  <img width="728" height="496" alt="Png" src="https://github.com/user-attachments/assets/75df0805-9d42-4751-b8f9-4eb356b93df0" />
+  <img width="1945" height="808" alt="Pixel Space Moon and Ringed Planet" src="https://github.com/user-attachments/assets/a5bbb96b-5be0-4bf2-84a5-80b16cc85f0b" />
+
 " width="400">
 </div>
