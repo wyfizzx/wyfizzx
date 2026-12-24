@@ -1,3 +1,4 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/cf9567d3-94b0-4679-80cd-f22d640c4840" alt="kitties n stars" width="400">
+  <img src="<img width="728" height="496" alt="image" src="https://github.com/user-attachments/assets/e322263e-b8e1-46b6-a59d-2f34fdd10734" />
+" width="400">
 </div>
